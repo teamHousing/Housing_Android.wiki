@@ -4,31 +4,27 @@
 
 # UserSelectActivity
 
-`private fun selectTenantButton(){`
-        `binding.btnUserselectTenant.setOnClickListener {`
-            `binding.btnUserselectTenant.isChecked = !binding.btnUserselectTenant.isChecked`
-            `binding.btnUserselectOwner.isChecked = false`
-            `//세입자 버튼 선택됐을 때만 다음 버튼 활성화`
-            `if(binding.btnUserselectTenant.isChecked){`
-                `binding.btnUserselectNext.isEnabled = true`
-                `binding.btnUserselectNext.setBackgroundResource(R.drawable.border_orange_fill_200_)`
-                `//세입자 타입을 intent로 넘겨주기-> 1 : 세입자, Postman통신할 때 :type 빼고 ~~/1 넣어서 보내주면 됨`
-                `//joinActivity로 넘어가기`
-                `isTenantValid = 1`
-                `binding.btnUserselectNext.setOnClickListener{`
-                    `val intent = Intent(this, AuthNumberActivity::class.java)`
-                    `intent.putExtra("type", isTenantValid)`
-                    `startActivity(intent)`
-
-                `}`
-            `}`
-            `//세입자 버튼 선택 안됐을 때 다음 버튼 비활성화`
-            `else{`
-                `binding.btnUserselectNext.isEnabled = false`
-                `binding.btnUserselectNext.setBackgroundResource(R.drawable.border_gray_fill_200)`
-            `}`
-        `}`
-    `}`
+private fun selectTenantButton(){  
+	    binding.btnUserselectTenant.setOnClickListener {  
+	  binding.btnUserselectTenant.isChecked = !binding.btnUserselectTenant.isChecked  
+	  binding.btnUserselectOwner.isChecked = false  
+	  if(binding.btnUserselectTenant.isChecked){  
+	            binding.btnUserselectNext.isEnabled = true  
+	  binding.btnUserselectNext.setBackgroundResource(R.drawable.border_black_fill_200)
+	  isTenantValid = 1  
+	  binding.btnUserselectNext.setOnClickListener{  
+	  val intent = Intent(this, AuthNumberActivity::class.java)  
+	                intent.putExtra("type", isTenantValid)  
+	                startActivity(intent)  
+	  
+	            }  
+	  }   
+	  else{  
+	            binding.btnUserselectNext.isEnabled = false  
+	  binding.btnUserselectNext.setBackgroundResource(R.drawable.border_gray_fill_200)  
+	        }  
+	    }  
+	}
 
 * 세입자의 경우 isTenantValid=1 저장해서 intent 활용하여 액티비티 간 데이터 전달을 해주었다.
 * 세입자 버튼을 선택했을 때만 인증번호 화면으로 넘어가게 했다.
