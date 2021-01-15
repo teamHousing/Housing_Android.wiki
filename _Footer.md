@@ -140,27 +140,24 @@ private fun selectTenantButton(){
 
 # NoticeDetailActivity
 ` var title = it.data.notice_title`
-                            `var contents = it.data.notice_contents`
-                            `var year = it.data.notice_year`
-                            `var month = it.data.notice_month`
-                            `var day = it.data.notice_day`
-                            `var time= it.data.notice_time`
-                            `var date = "${year}. ${month}. ${day}"`
-                            `var times = "${time}시"`
+``var contents = it.data.notice_contents``
+``var year = it.data.notice_year``
+``var month = it.data.notice_month``
+``var day = it.data.notice_day``
+``var time= it.data.notice_time``
+``var date = "${year}. ${month}. ${day}"``
+``var times = "${time}시"``
 
-                            `binding.tvNoticeDetailTitle.text = title`
-                            `binding.tvNoticeDetailContent.text = contents`
-
-                            `var responseAddCalendarList = mutableListOf<NoticeDetailData>()`
-                            `for(item in it.data.option){`
-                                `responseAddCalendarList.apply{`
-                                    `add(`
-                                            `NoticeDetailData(`
-                                                    `date, times`
-                                            `)`
-                                    `)`
-                                `}`
-                            `}`
+                         
+                            ``var responseAddCalendarList = mutableListOf<NoticeDetailData>()``
+                            ``for(item in it.data.option){``
+                                ``responseAddCalendarList.apply{``
+                                    ``add(``
+                                            ``NoticeDetailData(``
+                                                    ``date, times``
+                                            ``)``
+                                    ``)``
+        
 
 * 앞서 NoticeFragment와 유사하게 RecyclerView를 활용하여 구현했다. for문을 통해 해당 데이터 리스트를 추가하여 하나의 리스트 변수에 넣어주었다.
 
