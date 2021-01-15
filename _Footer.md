@@ -2,6 +2,7 @@
 
 임대인/세입자 선택 화면 -> 인증번호 일치 검사 -> 회원가입 플로우
 
+
 # UserSelectActivity
 
 private fun selectTenantButton(){  
