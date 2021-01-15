@@ -2,9 +2,9 @@
 
 임대인/세입자 선택 화면 -> 인증번호 일치 검사 -> 회원가입 플로우
 
-<img src="https://user-images.githubusercontent.com/46614405/104737272-60226380-5787-11eb-9aca-8b2649b8bda7.png">
-<img src="https://user-images.githubusercontent.com/46614405/104737299-67497180-5787-11eb-997a-5bb6cc696951.png">
-<img src="https://user-images.githubusercontent.com/46614405/104737315-6c0e2580-5787-11eb-91c8-0aa757a549db.png">
+<img src="https://user-images.githubusercontent.com/46614405/104737272-60226380-5787-11eb-9aca-8b2649b8bda7.gif">
+<img src="https://user-images.githubusercontent.com/46614405/104737299-67497180-5787-11eb-997a-5bb6cc696951.gif">
+<img src="https://user-images.githubusercontent.com/46614405/104737315-6c0e2580-5787-11eb-91c8-0aa757a549db.gif">
 
 
 # UserSelectActivity
