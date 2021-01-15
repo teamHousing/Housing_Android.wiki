@@ -47,7 +47,7 @@ private fun selectTenantButton(){
 `val intent = Intent(this@AuthNumberActivity,JoinActivity::class.java)`
                                 `isTenantValid = 1`
                                 `intent.putExtra("type", isTenantValid)`
-                                `//입력받은 인증번호 서버 통신 성공 시 intent로 가져가기`
+* 입력받은 인증번호 서버 통신 성공 시 intent로 가져간다.
                                 `intent.putExtra("auth_num", binding.etAuthnumberAuth.text.toString().toInt())`
                                 `startActivity(intent)`
 * UserSelectActivity에서 가져왔던 isTenantValid 값과 인증번호 값을 intent를 통해 JoinActivity까지 전달해주었다.
